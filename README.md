@@ -3,6 +3,23 @@
 A 3D city you can drive around in, built with **C++ and OpenGL (fixed pipeline) + GLUT** in Visual Studio.
 The project was made for the Computer Graphics course and covers every topic from the lectures and the lab sessions in one interactive scene.
 
+## Screenshots
+
+**Day**
+![Day](images/day.png)
+
+**Sunset**: the sky and light colours change with the time of day
+![Sunset](images/sunset.png)
+
+**Night**: window lights, street lamps and car headlights switch on automatically
+![Night](images/night.png)
+
+**The park at night**: the fountain, the pond and lit streets
+![Park at night](images/night_park.png)
+
+**Top view (orthographic camera, key C)**: the whole city with the mirror pond, shadows and the minimap
+![Top view](images/top_view.png)
+
 ## Features → course topics
 
 | Course topic | Where it appears in the project |
