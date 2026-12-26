@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Third-party code: do not count it in the language stats (so the repo shows as C++)
+OpenGL_Project/miniaudio.h linguist-vendored
+OpenGL_Project/Dependencies/** linguist-vendored
